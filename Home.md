@@ -18,3 +18,23 @@ docker -f Dockerfile path
 
 default tag: latest
 default service: basename $PWD
+
+## docker コマンドを実行する場所
+
+```
+scheduler/
+worker/
+dev/
+  docker-compose.yml
+  env_file
+prod/
+fabric/
+  fabfile
+```
+
+本番
+
+```
+docker-compose.yml
+env_file/
+```
