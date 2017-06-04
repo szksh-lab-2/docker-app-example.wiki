@@ -38,3 +38,29 @@ fabric/
 docker-compose.yml
 env_file/
 ```
+
+---
+
+* ローカルで動かしてみる: run, stop
+* テスト: tst
+* ipython: dipy
+* ipdb
+* リリース準備: release
+  * イメージのビルド・タグ付け
+
+## release
+
+```
+$ npm run release
+$ git push upstream master --follow-tags
+$ build
+$ push
+```
+
+## deploy
+
+```
+$ git checkout
+$ cd fabric
+$ fab deploy
+```
